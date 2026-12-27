@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/parlue/laya_decision",
+  "snapshot_utc": "2026-12-27T13:32:18.353325+00:00",
+  "selected_model": "champion-round-49",
+  "production_approved": false,
+  "automatic_forwarding_approved": false,
+  "weights_in_repository": false,
+  "models": [
+    {
+      "id": "champion-round-49",
+      "status": "selected_experimental_baseline",
+      "production_approved": false,
+      "weights_sha256": "44ca98ee986289c2037f32364aa74fce41378d74d4be28e6eeeeb8ce05879506"
+    },
+    {
+      "id": "corpus-v4-encoder",
+      "status": "candidate_not_promoted",
+      "production_approved": false,
+      "weights_sha256": "f51d2c0144d8e150bc7d219befb6919f2d84e82a10fb7ddd11e2edf1a540f23f"
+    }
+  ],
+  "completed_experiments": {
+    "controlled-v3": [
+      {
+        "variant": "head",
+        "before": {
+          "items": 400,
+          "accuracy": 0.93,
+          "brier": 0.0985
+        },
+        "after": {
+          "items": 400,
+          "accuracy": 0.93,
+          "brier": 0.1292
+        },
+        "eligible_for_further_review": false,
+        "promoted": false
+      },
+      {
+        "variant": "encoder",
+        "before": {
+          "items": 400,
+          "accuracy": 0.93,
+          "brier": 0.0985
+        },
+        "after": {
+          "items": 400,
+          "accuracy": 0.875,
+          "brier": 0.2244
+        },
+        "eligible_for_further_review": false,
+        "promoted": false
+      }
+    ],
+    "corpus-v4": [
+      {
+        "variant": "head",
+        "before": {
+          "items": 500,
+          "accuracy": 0.896,
+          "brier": 0.1643
+        },
+        "after": {
+          "items": 500,
+          "accuracy": 0.896,
+          "brier": 0.2194
+        },
+        "eligible_for_further_review": false,
+        "promoted": false
+      },
+      {
+        "variant": "encoder",
+        "before": {
+          "items": 500,
+          "accuracy": 0.896,
+          "brier": 0.1643
+        },
+        "after": {
+          "items": 500,
+          "accuracy": 0.986,
+          "brier": 0.027
+        },
+        "eligible_for_further_review": false,
+        "promoted": false
+      }
+    ]
+  },
+  "v4_legacy_selection": {
+    "before_accuracy": 0.93,
+    "after_accuracy": 0.8375
+  },
+  "rejected_pass_pilot": {
+    "threshold": 0.15,
+    "control_documents": 25,
+    "passed": 8,
+    "protected_documents_passed": 1,
+    "production_approved": false
+  },
+  "ongoing_experiment": {
+    "id": "names-v5",
+    "stage": "baseline evaluation",
+    "configuration": {
+      "train_rows": 635,
+      "new_names_train_rows": 132,
+      "selection_rows": 216,
+      "selection_parts": {
+        "old": 80,
+        "corpus": 100,
+        "names": 36
+      },
+      "epochs": 1,
+      "encoder_lr": 5e-07,
+      "head_lr": 1e-05,
+      "seed": 20261224,
+      "variants": [
+        "head",
+        "encoder"
+      ]
+    },
+    "base_model": "champion-round-49",
+    "automatic_promotion": false
+  },
+  "limitations": [
+    "Synthetic developmental evaluations; provisional labels",
+    "Different selection datasets are not a single learning curve",
+    "No independent production approval or validated forwarding threshold",
+    "Weight hashes identify local artifacts, but do not distribute them"
+  ]
+}
