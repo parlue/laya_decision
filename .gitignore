@@ -1,0 +1,16 @@
+# Local-only artifacts
+.runtime/
+models/
+runs/
+data/
+testkorpus-5000/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.dpapi
+*.log
+.env
+.env.*
+__pycache__/
